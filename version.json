@@ -1,37 +1,40 @@
 {
   "qb": {
-    "dealership": {
-      "version": "1.0.3",
-      "releaseDate": "2026-11-14",
+    "dealer": {
+      "version": "1.0.0",
+      "releaseDate": "2026-10-19",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "Added Finance Rules: enable instalment plans for the whole dealership or per category instead of vehicle by vehicle. New deliveries pick them up automatically, and individual vehicles can still have their own plans or be cash only. Found under Management > Vehicles > Finance Rules."
+        { "text": "Initial release." }
       ],
+      "missingFeatures": [],
       "removed": []
     }
   },
   "qbox": {
-    "dealership": {
-      "version": "1.0.3",
-      "releaseDate": "2026-11-14",
+    "dealer": {
+      "version": "1.0.0",
+      "releaseDate": "2026-10-19",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "Added Finance Rules: enable instalment plans for the whole dealership or per category instead of vehicle by vehicle. New deliveries pick them up automatically, and individual vehicles can still have their own plans or be cash only. Found under Management > Vehicles > Finance Rules."
+        { "text": "Initial release." }
       ],
+      "missingFeatures": [],
       "removed": []
     }
   },
   "esx": {
-    "dealership": {
-      "version": "1.0.3",
-      "releaseDate": "2026-11-14",
+    "dealer": {
+      "version": "1.0.0",
+      "releaseDate": "2026-10-19",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "Added Finance Rules: enable instalment plans for the whole dealership or per category instead of vehicle by vehicle. New deliveries pick them up automatically, and individual vehicles can still have their own plans or be cash only. Found under Management > Vehicles > Finance Rules."
+        { "text": "Initial release." }
       ],
+      "missingFeatures": [],
       "removed": []
     }
   }
